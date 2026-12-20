@@ -1,8 +1,10 @@
 const firebaseConfig = {
-  apiKey: "AIza...",
-  authDomain: "omar-school.firebaseapp.com",
-  projectId: "omar-school",
-  storageBucket: "omar-school.appspot.com",
-  messagingSenderId: "1234567890",
-  appId: "1:1234567890:web:abc123"
+  apiKey: "AIzaSyCt4AoKUs0bkXuehbJud58NZfPHCvIUTwM",
+  authDomain: "omar-school-7c4d0.firebaseapp.com",
+  projectId: "omar-school-7c4d0",
+  storageBucket: "omar-school-7c4d0.firebasestorage.app",
+  messagingSenderId: "599589871128",
+  appId: "1:599589871128:web:bc16323fc4ae0840dbed6d"
+};
+
 };
